@@ -1,4 +1,4 @@
-- [Getting Started](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/GettingStarted)
+- [Getting Started](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki)
 - [Assembly Attributes](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/AssemblyAttributes)
 
 - [\[assembly: RequiresField(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresField)
