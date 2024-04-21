@@ -27,6 +27,6 @@ using CessilCellsCeaChells.CeaChore;
 
 Now you can add any of the following attributes:
 ***
-- [\[assembly: RequiresField(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresField.md)
-- [\[assembly: RequiresProperty(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresProperty.md)
-- [\[assembly: RequiresMethod(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresMethod.md)
+- [\[assembly: RequiresField(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresField)
+- [\[assembly: RequiresProperty(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresProperty)
+- [\[assembly: RequiresMethod(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresMethod)
