@@ -4,3 +4,4 @@
 - [\[assembly: RequiresField(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresField)
 - [\[assembly: RequiresProperty(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresProperty)
 - [\[assembly: RequiresMethod(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresMethod)
+- [\[assembly: RequiresMethodDefaults(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresMethodDefaults)
