@@ -24,7 +24,7 @@ public string ExampleProperty { get; set; };
 **Example**:
 ```csharp
 using TestNamespace;
-[assembly: RequiresProperty(typeof(Player), "ExampleProperty", typeof(Test))]
+[assembly: RequiresProperty(typeof(Player), "ExampleProperty", typeof(Test), true)]
 
 namespace TestNamespace {
     public class Test {}
