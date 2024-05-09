@@ -26,7 +26,7 @@ public string ExampleProperty { get; set; };
 using TestNamespace;
 [assembly: RequiresProperty(typeof(Player), "ExampleProperty", typeof(Test))]
 
-namespace {
+namespace TestNamespace {
     public class Test {}
 }
 ```
