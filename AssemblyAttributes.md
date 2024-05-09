@@ -30,3 +30,8 @@ Now you can add any of the following attributes:
 - [\[assembly: RequiresField(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresField)
 - [\[assembly: RequiresProperty(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresProperty)
 - [\[assembly: RequiresMethod(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresMethod)
+- [\[assembly: RequiresMethodDefaults(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresMethodDefaults)
+- [\[assembly: RequiresEnumInsertion(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresEnumInsertion)
+
+Additionally, you can use the MSBuild tool to gain compile-time references to newly created members (except Enums).
+- [MSBuild Tool](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/MSBuild)
