@@ -1,5 +1,6 @@
 - [Getting Started](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki)
 - [Assembly Attributes](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/AssemblyAttributes)
+- [MSBuild Tool](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/MSBuild)
 
 - [\[assembly: RequiresField(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresField)
 - [\[assembly: RequiresProperty(...)\]](https://github.com/wwwDayDream/CessilCellsCeaChells/wiki/RequiresProperty)
