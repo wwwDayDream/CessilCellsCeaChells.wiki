@@ -15,7 +15,7 @@ This attribute is used to specify that your plugin requires a specific field to 
 ```csharp
 [assembly: RequiresField(typeof(Player), "exampleField", typeof(float))]
 ```
-**Creates**
+*Creates*
 ```csharp
 private float exampleField;
 ```

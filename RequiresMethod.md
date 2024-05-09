@@ -14,9 +14,9 @@ This attribute is used to specify that your plugin requires a specific method to
 
 **Example**:
 ```csharp
-[assembly: RequiresMethodAttribute(typeof(Player), "ExampleMethod", typeof(void), new Type[] { typeof(int), typeof(string) })]
+[assembly: RequiresMethod(typeof(Player), "ExampleMethod", typeof(void), new Type[] { typeof(int), typeof(string) })]
 ```
-**Creates**
+*Creates*
 ```csharp
 public void ExampleMethod(int pInt, string pString) { }
 ```
